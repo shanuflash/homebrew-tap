@@ -1,6 +1,6 @@
 cask "ray" do
-  version "0.13.0"
-  sha256 "a6bdbcb6643949f55167bec7b0352142e993a03df80bd928a2a5e0e499dc69c7"
+  version "0.14.0"
+  sha256 "11ce89a021622703a175f121c950721b5bb3ec3517aa8420072bee6fad9b21df"
 
   url "https://github.com/shanuflash/ray/releases/download/v#{version}/Ray-#{version}.dmg"
   name "Ray"
