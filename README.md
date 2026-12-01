@@ -6,4 +6,4 @@ Homebrew tap for [Stingray](https://github.com/shanuflash/stingray) (formerly Ra
 brew install shanuflash/tap/stingray
 ```
 
-Ray isn't notarized, so macOS asks once on first open (Homebrew's caveat says how). After that Ray updates itself.
+Stingray isn't notarized, so macOS asks once on first open (Homebrew's caveat says how). After that Stingray updates itself.
