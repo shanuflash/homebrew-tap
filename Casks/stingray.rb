@@ -1,6 +1,6 @@
 cask "stingray" do
-  version "0.15.0"
-  sha256 "92c080a30df9c2c8449695f21860cbdd5fe294eecadee0b6696c1f94dfbe2208"
+  version "0.15.1"
+  sha256 "7d8e1c202be8909a7672c6b63edc8a17c75c4170f10b6234bffd686df5068935"
 
   url "https://github.com/shanuflash/stingray/releases/download/v#{version}/Stingray-#{version}.dmg"
   name "Stingray"
